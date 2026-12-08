@@ -1,29 +1,102 @@
-<h1 align="center">Hi 👋, I'm William Hartono</h1>
-<h3 align="center">Passionate DevOps AI ML Engineer</h3>
+# Hi, I'm William Hartono
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=wholidi&label=Profile%20views&color=0e75b6&style=flat" alt="wholidi" /> </p>
+**Founder @ Urielle-AI | AI Governance, Safety & Assurance | Digital Transformation**
 
-- 🔭 I’m currently working on **AI ML**
+*Making AI governance work in real systems.*
 
-- 🌱 I’m currently learning **SQL Python**
+I work at the intersection of AI governance, technical AI safety and enterprise engineering, translating regulatory requirements and risk management principles into practical, testable and auditable AI systems.
 
-- 👯 I’m looking to collaborate on **Generative AI**
+My background spans over two decades of enterprise digital transformation, with experience across 29 projects and 55 countries. My current focus is on bridging the gap between AI governance frameworks and the technical evaluation of AI systems.
 
-- 💬 Ask me about **Digital Transformation**
+## Current Focus
 
-- 📫 How to reach me **https://www.linkedin.com/in/whartono**
+- **AI Governance & Assurance** — ISO/IEC 42001, EU AI Act, AI management systems and risk-based assurance.
+- **Technical AI Safety** — Model evaluation, evidence grounding, uncertainty, reliability and adversarial testing.
+- **Agentic AI Systems** — Multi-agent architectures, deterministic safeguards, human oversight and traceability.
+- **Enterprise AI Engineering** — Integration of AI capabilities into real-world enterprise processes and platforms.
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/whartono](https://www.linkedin.com/in/whartono)
+## Selected Projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/wholidipro" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="wholidipro" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/whartono" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="whartono" height="30" width="40" /></a>
-</p>
+### [Urielle — ISO/IEC 42001 AIMS Toolkit](https://github.com/wholidi/Urielle-ISO42001-AIMS-Toolkit)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+An AI governance engineering toolkit designed to translate ISO/IEC 42001 requirements into structured, evidence-based assessment workflows.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=wholidi&show_icons=true&locale=en&layout=compact" alt="wholidi" /></p>
+- Agentic AI assessment architecture
+- Evidence integrity and provenance
+- Deterministic validation and governance controls
+- Human-in-the-loop review
+- Reproducible audit workflows
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=wholidi&show_icons=true&locale=en" alt="wholidi" /></p>
+### [Urielle — AIMS Audit Reliability](https://github.com/wholidi/Urielle-AIMS-Audit-Reliability)
+
+An experimental AI safety research project investigating when AI auditors make incorrect evidence-based decisions.
+
+Developed through the OdySEA research programme, the project explores:
+
+- Evidence grounding and citation reliability
+- False acceptance and false rejection
+- Uncertainty and abstention
+- Benchmark-driven evaluation
+- Effectiveness and limitations of deterministic safeguards
+
+### [LLM Attack Detection Dashboard](https://github.com/wholidi/llm-attack-detection-dashboard)
+
+An exploration of LLM security, attack detection and monitoring through technical experimentation.
+
+### [Enterprise AI Platform](https://github.com/wholidi/enterprise-ai-platform)
+
+Exploring AI architecture and integration within enterprise environments.
+
+## Research Interests
+
+- Technical AI safety and alignment
+- AI model and agent evaluation
+- AI assurance and audit reliability
+- Evidence integrity and provenance
+- Uncertainty-aware AI decision-making
+- AI security and adversarial robustness
+- Human oversight and accountable AI systems
+
+## Technology & Engineering
+
+| Domain | Technologies |
+|---|---|
+| AI & Machine Learning | Python, PyTorch, TensorFlow, Scikit-learn, OpenAI API |
+| Agentic AI | LangChain, LLM orchestration, multi-agent systems |
+| Application Engineering | FastAPI, Streamlit, React, JavaScript, TypeScript |
+| Cloud & DevOps | AWS, Google Cloud, Docker, GitHub Actions |
+| Data Engineering | SQL, NoSQL, Pandas, Jupyter |
+| Enterprise Systems | SAP S/4HANA, MES, IoT, SAP Datasphere, SAP Analytics Cloud |
+| AI Governance | ISO/IEC 42001, EU AI Act, evidence-based assurance |
+
+## Professional Development
+
+- AI governance and EU AI Act
+- Responsible and secure generative AI
+- Technical AI safety research
+- Machine learning and MLOps
+- Cloud architecture
+- Enterprise digital transformation
+
+## Open to Collaboration
+
+I welcome opportunities to collaborate with researchers, engineers and governance professionals working on:
+
+- AI safety evaluation and benchmarking
+- AI governance engineering
+- Open-source AI assurance tools
+- Trustworthy agentic AI systems
+- Responsible enterprise AI adoption
+
+## Connect
+
+- [Urielle-AI](https://urielle-ai.com)
+- [LinkedIn](https://www.linkedin.com/in/whartono)
+- [Personal Portfolio](https://wholidi.github.io/)
+- [GitHub Repositories](https://github.com/wholidi?tab=repositories)
+
+---
+
+**From Digital Transformation to AI Governance. From AI Governance to AI Safety.**
+
+Building AI systems that are not only capable, but also trustworthy, accountable and auditable.
